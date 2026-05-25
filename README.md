@@ -9,7 +9,7 @@
 
 <h2> 👨🏻‍💻 &nbsp;About Me </h2>
 
-I'm a software engineer focused on full stack development, passionate about building scalable, modern, and well-architected solutions. I’ve worked on high-impact projects in UK, and the US, using technologies like TypeScript, React & React Native, Next.js, Node.js,PostgreSQL, microservices, and much more.
+I'm a software engineer focused on full stack development, passionate about building scalable, modern, and well-architected solutions. I’ve worked on high-impact projects in Nigeria, and the US, using technologies like TypeScript, React & React Native, Next.js, Node.js,PostgreSQL, microservices, and much more.
 
 I wrote my first lines of code at age 15 when I wanted to create a private server for a game I loved at the time. After a lot of research, I finally got it online — and the feeling was magical. I realized I could customize anything just by writing code. That moment changed everything for me: I knew I wanted to become a developer.
 
