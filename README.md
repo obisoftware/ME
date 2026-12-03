@@ -20,11 +20,11 @@ This repo is a single-page portfolio (`index.html`) with a keyboard-accessible t
 ## View it
 
 Open `index.html` in a browser, or visit the live page once GitHub Pages is on:
-`https://github.com/obisoftware/me/`
+`https://obisoftware.github.io/accessible-ui-demo`
 
 ## Contact
 
-josephanayo@gmail.com | [github.com/obisoftware](https://github.com/obisoftware)
+josephanayo@gmail.com | [github.com/obisoftware](obisoftware.github.io/accessible-ui-demo)
 
 
 
